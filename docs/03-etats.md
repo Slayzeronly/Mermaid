@@ -7,6 +7,7 @@ Cette vue suit **une seule réservation**, depuis sa création à l'état `EN_AT
 ## Diagramme
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"background":"#000000","primaryColor":"#000000","primaryBorderColor":"#ffffff","primaryTextColor":"#ffffff","lineColor":"#ffffff","textColor":"#ffffff","secondaryColor":"#000000","tertiaryColor":"#000000","transitionColor":"#ffffff","transitionLabelColor":"#ffffff","stateLabelColor":"#ffffff","stateBkg":"#000000","labelBackgroundColor":"#000000","edgeLabelBackground":"#000000","mainBkg":"#000000","nodeBorder":"#ffffff","specialStateColor":"#ffffff","innerEndBackground":"#ffffff"}}}%%
 stateDiagram-v2
     [*] --> EN_ATTENTE: création (dates valides et logement disponible)
     EN_ATTENTE --> CONFIRMEE: paiement accepté
