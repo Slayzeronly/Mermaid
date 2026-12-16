@@ -8,9 +8,10 @@ Cette vue décrit **uniquement le parcours interactif avec un résultat de paiem
 
 ## Diagramme
 
-Les rectangles sont des actions, les losanges des décisions, les formes arrondies les fins du parcours (vert : confirmation, rouge : demande sans suite).
+Les rectangles sont des actions, les losanges des décisions, les formes arrondies les fins du parcours (trait épais : confirmation, trait pointillé : demande sans suite).
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"background":"#000000","primaryColor":"#000000","primaryBorderColor":"#ffffff","primaryTextColor":"#ffffff","lineColor":"#ffffff","textColor":"#ffffff","edgeLabelBackground":"#000000"}}}%%
 flowchart TD
     A["Le client choisit un logement et des dates"] --> B{"Départ strictement postérieur à l'arrivée ?"}
     B -->|Non| C["Message : corriger les dates<br/>(aucune réservation, aucun paiement)"]
@@ -24,8 +25,8 @@ flowchart TD
     I --> J(["Fin : afficher la confirmation"])
     H -->|Refusée| K["Réservation REFUSEE<br/>et dates libérées"]
     K --> L(["Fin : un nouvel essai exige<br/>une nouvelle réservation"])
-    classDef reussite fill:#d4edda,stroke:#2e7d32,color:#000
-    classDef sanssuite fill:#f8d7da,stroke:#b71c1c,color:#000
+    classDef reussite fill:#000,stroke:#fff,stroke-width:3px,color:#fff
+    classDef sanssuite fill:#000,stroke:#fff,stroke-dasharray:5 3,color:#fff
     class J reussite
     class E,L sanssuite
 ```
