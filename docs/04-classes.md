@@ -9,6 +9,7 @@ Quels sont les objets métier de la réservation et comment sont-ils liés ? Le 
 ## Diagramme
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"background":"#000000","primaryColor":"#000000","primaryBorderColor":"#ffffff","primaryTextColor":"#ffffff","lineColor":"#ffffff","textColor":"#ffffff","secondaryColor":"#000000","tertiaryColor":"#000000","mainBkg":"#000000","nodeBorder":"#ffffff","classText":"#ffffff","edgeLabelBackground":"#000000"}}}%%
 classDiagram
     class Client {
         +String identifiant
