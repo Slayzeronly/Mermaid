@@ -9,6 +9,7 @@ Exemple recopié, puis modifié de trois façons : libellé changé (« Demander
 Version `LR` (temporaire) : le diagramme se lit de gauche à droite. Il devient large et les libellés longs se serrent, c'est moins lisible ici.
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"background":"#000000","primaryColor":"#000000","primaryBorderColor":"#ffffff","primaryTextColor":"#ffffff","lineColor":"#ffffff","textColor":"#ffffff","secondaryColor":"#000000","tertiaryColor":"#000000","mainBkg":"#000000","nodeBorder":"#ffffff","edgeLabelBackground":"#000000","transitionColor":"#ffffff","transitionLabelColor":"#ffffff","stateLabelColor":"#ffffff","stateBkg":"#000000","labelBackgroundColor":"#000000","specialStateColor":"#ffffff","innerEndBackground":"#ffffff","classText":"#ffffff"}}}%%
 flowchart LR
     A["Lire la demande"] --> B{"Demande complète ?"}
     B -->|Oui| C["Examiner la demande"]
@@ -19,6 +20,7 @@ flowchart LR
 Version conservée (`TD`, plus lisible pour un parcours avec décisions) :
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"background":"#000000","primaryColor":"#000000","primaryBorderColor":"#ffffff","primaryTextColor":"#ffffff","lineColor":"#ffffff","textColor":"#ffffff","secondaryColor":"#000000","tertiaryColor":"#000000","mainBkg":"#000000","nodeBorder":"#ffffff","edgeLabelBackground":"#000000","transitionColor":"#ffffff","transitionLabelColor":"#ffffff","stateLabelColor":"#ffffff","stateBkg":"#000000","labelBackgroundColor":"#000000","specialStateColor":"#ffffff","innerEndBackground":"#ffffff","classText":"#ffffff"}}}%%
 flowchart TD
     A["Lire la demande"] --> B{"Demande complète ?"}
     B -->|Oui| C["Examiner la demande"]
@@ -49,6 +51,7 @@ flowchart TD
 **Correction.** Ajouter la seule `}` manquante, sans ajouter de contrôle métier :
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"background":"#000000","primaryColor":"#000000","primaryBorderColor":"#ffffff","primaryTextColor":"#ffffff","lineColor":"#ffffff","textColor":"#ffffff","secondaryColor":"#000000","tertiaryColor":"#000000","mainBkg":"#000000","nodeBorder":"#ffffff","edgeLabelBackground":"#000000","transitionColor":"#ffffff","transitionLabelColor":"#ffffff","stateLabelColor":"#ffffff","stateBkg":"#000000","labelBackgroundColor":"#000000","specialStateColor":"#ffffff","innerEndBackground":"#ffffff","classText":"#ffffff"}}}%%
 flowchart TD
     A["Saisir les dates"] --> B{"Dates valides ?"}
     B -->|Oui| C["Continuer"]
@@ -61,6 +64,7 @@ flowchart TD
 Code initial :
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"background":"#000000","primaryColor":"#000000","primaryBorderColor":"#ffffff","primaryTextColor":"#ffffff","lineColor":"#ffffff","textColor":"#ffffff","secondaryColor":"#000000","tertiaryColor":"#000000","mainBkg":"#000000","nodeBorder":"#ffffff","edgeLabelBackground":"#000000","transitionColor":"#ffffff","transitionLabelColor":"#ffffff","stateLabelColor":"#ffffff","stateBkg":"#000000","labelBackgroundColor":"#000000","specialStateColor":"#ffffff","innerEndBackground":"#ffffff","classText":"#ffffff"}}}%%
 stateDiagram-v2
     [*] --> EN_ATTENTE
     EN_ATTENTE --> CONFIRMEE: paiement refuse
@@ -73,6 +77,7 @@ stateDiagram-v2
 **Correction.** Remplacer l'événement par « paiement accepte » :
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"background":"#000000","primaryColor":"#000000","primaryBorderColor":"#ffffff","primaryTextColor":"#ffffff","lineColor":"#ffffff","textColor":"#ffffff","secondaryColor":"#000000","tertiaryColor":"#000000","mainBkg":"#000000","nodeBorder":"#ffffff","edgeLabelBackground":"#000000","transitionColor":"#ffffff","transitionLabelColor":"#ffffff","stateLabelColor":"#ffffff","stateBkg":"#000000","labelBackgroundColor":"#000000","specialStateColor":"#ffffff","innerEndBackground":"#ffffff","classText":"#ffffff"}}}%%
 stateDiagram-v2
     [*] --> EN_ATTENTE
     EN_ATTENTE --> CONFIRMEE: paiement accepte
@@ -87,6 +92,7 @@ stateDiagram-v2
 Code initial :
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"background":"#000000","primaryColor":"#000000","primaryBorderColor":"#ffffff","primaryTextColor":"#ffffff","lineColor":"#ffffff","textColor":"#ffffff","secondaryColor":"#000000","tertiaryColor":"#000000","mainBkg":"#000000","nodeBorder":"#ffffff","edgeLabelBackground":"#000000","transitionColor":"#ffffff","transitionLabelColor":"#ffffff","stateLabelColor":"#ffffff","stateBkg":"#000000","labelBackgroundColor":"#000000","specialStateColor":"#ffffff","innerEndBackground":"#ffffff","classText":"#ffffff"}}}%%
 classDiagram
     Client "0..*" --> "1" Reservation : effectue
 ```
@@ -96,6 +102,7 @@ classDiagram
 **Correction.**
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"background":"#000000","primaryColor":"#000000","primaryBorderColor":"#ffffff","primaryTextColor":"#ffffff","lineColor":"#ffffff","textColor":"#ffffff","secondaryColor":"#000000","tertiaryColor":"#000000","mainBkg":"#000000","nodeBorder":"#ffffff","edgeLabelBackground":"#000000","transitionColor":"#ffffff","transitionLabelColor":"#ffffff","stateLabelColor":"#ffffff","stateBkg":"#000000","labelBackgroundColor":"#000000","specialStateColor":"#ffffff","innerEndBackground":"#ffffff","classText":"#ffffff"}}}%%
 classDiagram
     Client "1" --> "0..*" Reservation : effectue
 ```
