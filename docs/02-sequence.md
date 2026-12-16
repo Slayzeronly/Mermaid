@@ -11,6 +11,7 @@ Cette vue décrit une réponse de paiement **immédiate** (tronc commun) : pas d
 Les messages pleins (`->>`) sont des demandes, les pointillés (`-->>`) des réponses. Les numéros permettent de citer un message précis en revue.
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"background":"#000000","primaryColor":"#000000","primaryBorderColor":"#ffffff","primaryTextColor":"#ffffff","lineColor":"#ffffff","textColor":"#ffffff","actorBkg":"#000000","actorBorder":"#ffffff","actorTextColor":"#ffffff","actorLineColor":"#ffffff","signalColor":"#ffffff","signalTextColor":"#ffffff","labelBoxBkgColor":"#000000","labelBoxBorderColor":"#ffffff","labelTextColor":"#ffffff","loopTextColor":"#ffffff","noteBkgColor":"#000000","noteBorderColor":"#ffffff","noteTextColor":"#ffffff","sequenceNumberColor":"#000000"}}}%%
 sequenceDiagram
     autonumber
     participant Client
